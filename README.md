@@ -1,18 +1,24 @@
 # QA Projects Catalog
 
-Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **QA Projects** category.
+Private umbrella catalog for the **13** repositories in the SudarshanTechLabs **QA Projects** category.
 
 ## Repositories
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
+| [A11ySweep](https://github.com/SUDARSHANCHAUDHARI/A11ySweep) | Page-wide accessibility audit for an HTML file or a URL | Python | Private |
+| [AITesterPath](https://github.com/SUDARSHANCHAUDHARI/AITesterPath) | Free, unofficial study notes and practice questions for the ISTQB CT-AI exam | HTML | Public |
 | [AutoQALabs](https://github.com/SUDARSHANCHAUDHARI/AutoQALabs) | AutoQALabs — Automated QA testing lab and experimentation workspace | JavaScript | Private |
+| [DevRoadmap](https://github.com/SUDARSHANCHAUDHARI/DevRoadmap) | Practical roadmap for becoming a developer who ships | Markdown | Public |
+| [FlakeHunter](https://github.com/SUDARSHANCHAUDHARI/FlakeHunter) | Runs a test command many times and tells you whether it is flaky | Python | Private |
 | [MultiScreenQAGrid](https://github.com/SUDARSHANCHAUDHARI/MultiScreenQAGrid) | Visual QA monitoring wall for many screens at once | TypeScript | Public |
+| [PersonaTesters](https://github.com/SUDARSHANCHAUDHARI/PersonaTesters) | AI testers that each play one persona and use your website or Android app toward a goal | TypeScript | Public |
 | [QACraft](https://github.com/SUDARSHANCHAUDHARI/QACraft) | Reusable AI skills, workflows, schemas, and templates for everyday software QA work. | HTML | Public |
 | [QAVerse](https://github.com/SUDARSHANCHAUDHARI/QAVerse) | AI cross-platform testing lab manager | TypeScript | Public |
 | [QuizCraftQA](https://github.com/SUDARSHANCHAUDHARI/QuizCraftQA) | ISTQB exam prep web app — turn PDF study materials into adaptive quizzes. PWA, offline-capable, optional AI features. | JavaScript | Public |
 | [QuizCraftQAAI](https://github.com/SUDARSHANCHAUDHARI/QuizCraftQAAI) | Gemini API backend for QuizCraftQA — AI-powered ISTQB question generation (Python/FastAPI) | JavaScript | Public |
 | [QuizCraftQANotebookLM](https://github.com/SUDARSHANCHAUDHARI/QuizCraftQANotebookLM) | Manual NotebookLM workflow for ISTQB exam prep — prompt templates and guides | JavaScript | Public |
+| [TestPilotAI](https://github.com/SUDARSHANCHAUDHARI/TestPilotAI) | Local-first QA platform: import test reports, see what failed and why | Python | Private |
 
 ## Catalog policy
 
@@ -21,7 +27,7 @@ Private umbrella catalog for the **7** repositories in the SudarshanTechLabs **Q
 - Repository visibility is reported, never changed by the catalog.
 - Update entries from actual repository and GitHub evidence.
 
-See [AUDIT.md](AUDIT.md) for category health, documentation coverage, and local-worktree cautions.
+See [AUDIT.md](AUDIT.md) (2026-08-10, covers the first 7 repositories) for category health, documentation coverage, and local-worktree cautions.
 
 ---
 
