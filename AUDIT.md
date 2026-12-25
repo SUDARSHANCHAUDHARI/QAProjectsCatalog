@@ -1,30 +1,31 @@
 # QA Projects Category Audit
 
-Audit date: 2026-08-10
+Audit date: 2026-12-25
 
 ## Summary
 
-- Repositories: 7
-- Private: 1
-- Public: 6
+- Repositories: 13
+- Private: 4
+- Public: 9
 - Archived: 0
-- Root README present: 7/7
-- Local repositories with uncommitted changes: 2/7
+- Root README present: 13/13
+- Local repositories with uncommitted changes: 0/13
 
 ## Primary languages
 
 | Language | Repositories |
 |---|---:|
 | JavaScript | 4 |
-| TypeScript | 2 |
-| HTML | 1 |
+| Python | 3 |
+| TypeScript | 3 |
+| HTML | 2 |
+| Unknown | 1 |
+
+GitHub reports no primary language for `DevRoadmap`.
 
 ## Local worktrees requiring care
 
-These repositories had local changes during inventory. The catalog process did not edit, stage, commit, stash, or discard them:
-
-- MultiScreenQAGrid (1 status entries)
-- QuizCraftQAAI (1 status entries)
+No local repository in this category had uncommitted changes during the inventory.
 
 ## Missing root README files
 

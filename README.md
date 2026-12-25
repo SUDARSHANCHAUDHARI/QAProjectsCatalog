@@ -27,7 +27,7 @@ Private umbrella catalog for the **13** repositories in the SudarshanTechLabs **
 - Repository visibility is reported, never changed by the catalog.
 - Update entries from actual repository and GitHub evidence.
 
-See [AUDIT.md](AUDIT.md) (2026-08-10, covers the first 7 repositories) for category health, documentation coverage, and local-worktree cautions.
+See [AUDIT.md](AUDIT.md) for category health, documentation coverage, and local-worktree cautions.
 
 ---
 
