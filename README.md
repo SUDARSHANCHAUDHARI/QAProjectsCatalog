@@ -6,11 +6,11 @@ Private umbrella catalog for the **13** repositories in the SudarshanTechLabs **
 
 | Repository | Description | Primary language | Visibility |
 |---|---|---|---|
-| [A11ySweep](https://github.com/SUDARSHANCHAUDHARI/A11ySweep) | Page-wide accessibility audit for an HTML file or a URL | Python | Private |
+| [A11ySweep](https://github.com/SUDARSHANCHAUDHARI/A11ySweep) | Page-wide accessibility audit for an HTML file or a URL | Python | Public |
 | [AITesterPath](https://github.com/SUDARSHANCHAUDHARI/AITesterPath) | Free, unofficial study notes and practice questions for the ISTQB CT-AI exam | HTML | Public |
 | [AutoQALabs](https://github.com/SUDARSHANCHAUDHARI/AutoQALabs) | AutoQALabs — Automated QA testing lab and experimentation workspace | JavaScript | Private |
 | [DevRoadmap](https://github.com/SUDARSHANCHAUDHARI/DevRoadmap) | Practical roadmap for becoming a developer who ships | Markdown | Public |
-| [FlakeHunter](https://github.com/SUDARSHANCHAUDHARI/FlakeHunter) | Runs a test command many times and tells you whether it is flaky | Python | Private |
+| [FlakeHunter](https://github.com/SUDARSHANCHAUDHARI/FlakeHunter) | Runs a test command many times and tells you whether it is flaky | Python | Public |
 | [MultiScreenQAGrid](https://github.com/SUDARSHANCHAUDHARI/MultiScreenQAGrid) | Visual QA monitoring wall for many screens at once | TypeScript | Public |
 | [PersonaTesters](https://github.com/SUDARSHANCHAUDHARI/PersonaTesters) | AI testers that each play one persona and use your website or Android app toward a goal | TypeScript | Public |
 | [QACraft](https://github.com/SUDARSHANCHAUDHARI/QACraft) | Reusable AI skills, workflows, schemas, and templates for everyday software QA work. | HTML | Public |
