@@ -4,14 +4,16 @@ Audit date: 2026-12-25
 
 Visibility updated: 2026-12-26
 
+Repository list updated: 2026-12-27
+
 ## Summary
 
-- Repositories: 13
+- Repositories: 12
 - Private: 2
-- Public: 11
+- Public: 10
 - Archived: 0
-- Root README present: 13/13
-- Local repositories with uncommitted changes: 0/13
+- Root README present: 12/12
+- Local repositories with uncommitted changes: 0/12
 
 ## Primary languages
 
@@ -21,9 +23,6 @@ Visibility updated: 2026-12-26
 | Python | 3 |
 | TypeScript | 3 |
 | HTML | 2 |
-| Unknown | 1 |
-
-GitHub reports no primary language for `DevRoadmap`.
 
 ## Local worktrees requiring care
 
